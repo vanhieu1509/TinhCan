@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Tính Cân - Khởi Toàn</title>
+    <meta name="description" content="Chương trình tính độ phân giải cân">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/index.css" />
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/function.js"></script>
+</head>
+<body>
+    <div class="app-wrapper">
+        <div class="main-container">
+            <h2 class="header-title">TRUNG TÂM HIỆU CHUẨN KIỂM ĐỊNH KHỞI TOÀN</h2>
+            <h3 class="sub-title">Chương Trình Tính Cân</h3>
+            <h4 class="designer-info">Thiết Kế: KS. Võ Văn Trung</h4>
+            
+            <form id="calcForm" class="calc-form">
+                <div class="custom-form-group">
+                    <label>Đơn vị</label>
+                    <div class="radio-group">
+                        <label class="radio-inline">
+                            <input type="radio" name="donvi" value="1" checked>
+                            <span class="radio-label">g</span>
+                        </label>
+                        <label class="radio-inline">
+                            <input type="radio" name="donvi" value="2">
+                            <span class="radio-label">Kg</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="custom-form-group">
+                    <label for="max">Mức cân lớn nhất</label>
+                    <div class="custom-input-group">
+                        <input id="max" name="max" class="custom-form-control" type="number" step="any" placeholder="Nhập mức cân lớn nhất" required>
+                        <span class="custom-input-addon" id="maxdv">g</span>
+                    </div>
+                </div>
+
+                <div class="custom-form-group">
+                    <label for="dophangiai">Độ phân giải</label>
+                    <div class="custom-input-group">
+                        <input id="dophangiai" name="dophangiai" class="custom-form-control" type="number" step="any" placeholder="Nhập độ phân giải" required>
+                        <span class="custom-input-addon" id="phangiaidv">g</span>
+                    </div>
+                </div>
+
+                <div class="action-group">
+                    <button id="btnCal" class="btn-primary-custom" type="submit">
+                        Tính Toán
+                    </button>
+                </div>
+                
+                <div id="kq" class="result-box">
+                    <div class="result-header">Kết Quả</div>
+                    <div class="result-item"><span id="kqn"></span></div>
+                    <div class="result-item"><span id="kqe"></span></div>
+                    <div class="result-item"><span id="kqmin"></span></div>
+                    <div id="sscp"></div>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
